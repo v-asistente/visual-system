@@ -128,3 +128,10 @@ nav .contact-link { color: var(--navy); border: 1px solid #a5bccb; border-radius
     flex-shrink: 0;
 }
 
+.contact .shipping-note {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #7cd8f5;
+}
+
